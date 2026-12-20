@@ -52,7 +52,8 @@ export const enApproval: ApprovalCopy = {
   },
   runsOn: {
     device: 'Runs on your computer',
-    deviceHint: 'Through this app, outside the computer or sandbox the agent runs in. Approve only what you want done on this computer.',
+    deviceHint:
+      'Through this app, outside the computer or sandbox the agent runs in. Approve only what you want done on this computer.',
     ssh: 'Runs on the agent’s SSH host',
     docker: 'Runs in the agent’s Docker container',
     sandbox: 'Runs in the agent’s cloud sandbox',

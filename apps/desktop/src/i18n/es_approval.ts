@@ -54,7 +54,8 @@ export const esApproval: Partial<ApprovalCopy> = {
   },
   runsOn: {
     device: 'Se ejecuta en tu computadora',
-    deviceHint: 'A través de esta app, fuera de la máquina o el sandbox del agente. Aprueba solo lo que quieras que se haga en esta computadora.',
+    deviceHint:
+      'A través de esta app, fuera de la máquina o el sandbox del agente. Aprueba solo lo que quieras que se haga en esta computadora.',
     ssh: 'Se ejecuta en el host SSH del agente',
     docker: 'Se ejecuta en el contenedor Docker del agente',
     sandbox: 'Se ejecuta en el sandbox en la nube del agente',

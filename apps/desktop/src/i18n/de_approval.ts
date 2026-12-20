@@ -53,7 +53,8 @@ export const deApproval: Partial<ApprovalCopy> = {
   },
   runsOn: {
     device: 'Läuft auf deinem Computer',
-    deviceHint: 'Über diese App, außerhalb des Rechners oder der Sandbox des Agenten. Erlaube nur, was auf diesem Computer passieren soll.',
+    deviceHint:
+      'Über diese App, außerhalb des Rechners oder der Sandbox des Agenten. Erlaube nur, was auf diesem Computer passieren soll.',
     ssh: 'Läuft auf dem SSH-Host des Agenten',
     docker: 'Läuft im Docker-Container des Agenten',
     sandbox: 'Läuft in der Cloud-Sandbox des Agenten',
